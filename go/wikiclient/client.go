@@ -7,10 +7,10 @@ import (
 	"io/ioutil"
 	"net/http"
 
-	pb "github.com/omustardo/wikitree-api-client/go/proto"
 	"github.com/pkg/errors"
 	"google.golang.org/grpc"
 	"google.golang.org/protobuf/encoding/protojson"
+	pb "github.com/omustardo/wikitree-api-client/go/proto"
 )
 
 // defaultEndpoint is the WikiTree API.
