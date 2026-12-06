@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"os"
 
+	"google.golang.org/protobuf/proto"
 	pb "github.com/omustardo/wikitree-api-client/go/proto"
 	"github.com/omustardo/wikitree-api-client/go/wikiclient"
-	"google.golang.org/protobuf/proto"
 )
 
 func main() {
